@@ -11,14 +11,16 @@
 // "morning gorgeous", blanket-thief and snoring motifs
 // flooding the field, so this line avoids them: the mechanism
 // is a household care ledger (cat fed, toast on) whose warmth
-// is undercut by the cat's expected lie and a one-word dry
-// reversal at the close. Six independent scorings put it
-// top-three every time and first in the final three.
+// is undercut by the cat's expected lie. Round 1 ranked
+// 289/5,510; this refine keeps the family and turns the lie
+// into a running gag covering both the breakfast and the love
+// declaration. Three independent blind scorings ranked it
+// 1/3/1 and ahead of the round-1 line every time.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const noteLine =
-  "Cat's been fed, whatever she tells you. Toast's in the " +
-  "toaster, and I love you more than she does. Barely.";
+  "Cat's fed, toast's in, and I love you more than she " +
+  "does. She says that's a lie too.";
 
 const MAX_CHARS = 140;
 
